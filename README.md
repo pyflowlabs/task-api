@@ -5,6 +5,8 @@ database. It covers the full set of CRUD operations (create, read, update, delet
 codes and input validation. SQLite keeps everything in a single file, so there is no database server
 to install or configure.
 
+![Task API reference: endpoints and an example request and response](docs/api-reference.png)
+
 ## Endpoints
 
 | Method | Path | Description |

@@ -16,6 +16,10 @@ const PORT = process.env.PORT || 3000;
 // Parse JSON request bodies into req.body.
 app.use(express.json());
 
+// Pretty-print JSON responses with 2-space indentation so they are easy to read
+// straight in the browser or terminal.
+app.set("json spaces", 2);
+
 // Turn a raw database row into a clean API object (done as a real boolean).
 function toTask(row) {
   return { id: row.id, title: row.title, done: Boolean(row.done), created_at: row.created_at };
