@@ -1,0 +1,11 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# SQLite database (created at runtime)
+*.db
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
